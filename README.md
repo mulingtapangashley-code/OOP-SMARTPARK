@@ -28,42 +28,50 @@ Finding an available parking space can be difficult during busy school hours. Sm
 ## Application Screenshots
 
 ### 1. Personnel Login
-![SmartPark login screen](screenshots/01-login.webp)
+<img width="1918" height="1078" alt="smartparkss" src="https://github.com/user-attachments/assets/534555a1-b0a4-4737-946f-ff66ec5dfe90" />
+
 
 ### 2. Parking Desk
 The dashboard displays personnel on duty, total parking capacity, available spaces, and the main parking actions.
 
-![SmartPark parking desk](screenshots/02-parking-desk.webp)
+<img width="1918" height="1078" alt="parkingss" src="https://github.com/user-attachments/assets/772ee608-47a7-45b2-b631-93717c8b6c50" />
+
 
 ### 3. Register a Vehicle
 Personnel enter the vehicle owner's name, plate number, and vehicle type.
 
-![Vehicle registration screen](screenshots/03-register-vehicle.webp)
+<img width="1918" height="1078" alt="941957781_990502853763011_1231507981329068883_n" src="https://github.com/user-attachments/assets/f743e6a8-7f82-4716-8c6f-eea0b0a9cef5" />
+
 
 ### 4. Parking Availability
 Shows the remaining spaces for the selected vehicle category.
 
-![Parking availability screen](screenshots/04-parking-availability.webp)
+<img width="1918" height="1050" alt="946718595_2239290257469130_4826529764220036563_n" src="https://github.com/user-attachments/assets/1b311e74-58ab-4dcf-9311-227a0dd09972" />
+
 
 ### 5. Vehicle Successfully Parked
 Displays the assigned slot and the vehicle's basic parking information.
 
-![Vehicle parked confirmation](screenshots/05-vehicle-parked.webp)
+<img width="1918" height="1078" alt="943300357_1536984075159806_5734948083859278693_n" src="https://github.com/user-attachments/assets/f126156c-f32c-47d4-9a99-fa571f8506de" />
+
 
 ### 6. Vehicle Time-out
 Personnel enter the plate number to find a vehicle for checkout.
 
-![Vehicle time-out screen](screenshots/06-vehicle-timeout.webp)
+<img width="1918" height="1078" alt="943887639_1143067651431722_2026819495454187477_n" src="https://github.com/user-attachments/assets/47e3f46c-5a8a-4b38-97dd-8e09e53eeb5c" />
+
 
 ### 7. Review Checkout
 Shows vehicle details and the payment section before checkout is confirmed.
 
-![Review checkout screen](screenshots/07-review-checkout.webp)
+<img width="1918" height="1075" alt="944495995_2086896735196973_2160532960503755055_n" src="https://github.com/user-attachments/assets/895ccdd5-e382-46a0-ad6e-d6ce3db4a1a7" />
+
 
 ### 8. Checkout Complete
 Displays the completed parking receipt and transaction details.
 
-![Checkout receipt screen](screenshots/08-checkout-receipt.webp)
+<img width="1918" height="1078" alt="944616148_1868951994145761_8936079891454369430_n" src="https://github.com/user-attachments/assets/b4bddf40-7296-472a-9136-986ff733c317" />
+
 
 ## UML Class Diagram
 
