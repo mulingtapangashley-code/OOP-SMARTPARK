@@ -13,14 +13,14 @@ import javax.crypto.SecretKeyFactory;
 import javax.crypto.spec.PBEKeySpec;
 
 final class Accounts {
-    private static final String DEMO_USER = "attendant";
+    private static final String DEMO_USER = "smartpark";
     private static final int ITERATIONS = 600_000;
     private final Path file = Path.of(System.getProperty("user.home"), ".smartpark", "accounts.properties");
 
     boolean matches(String username, char[] password) throws IOException {
         String key = normalize(username);
         if (key.equals(DEMO_USER)) {
-            return Arrays.equals(password, new char[]{'s', 'm', 'a', 'r', 't', 'p', 'a', 'r', 'k'});
+            return Arrays.equals(password, new char[]{'0', '0', '0', '0', '0', '0', '0', '0', '0'});
         }
         if (password.length < 8 || password.length > 128) {
             return false;
